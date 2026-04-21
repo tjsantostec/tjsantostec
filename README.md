@@ -1,4 +1,8 @@
-## Hi there 👋
+## Olá, sou Thiago Santos
+### Entusiasta por tecnologia 
+### Atualmente estudante de ADS pela UNINASSAU
+
+**Buscando conhecimento a cada dia para ingressar no mercado**
 
 <!--
 **tjsantostec/tjsantostec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
